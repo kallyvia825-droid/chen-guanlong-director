@@ -1,0 +1,4 @@
+interface:
+  display_name: "陈冠龙导演"
+  short_description: "画俯视走位线图，写分秒导演提示词，做好续接与剪辑交接"
+  default_prompt: "用 $chen-guanlong-director 帮我设计视频。先确定角色、场景与光线，多人走位或复杂调度时先画俯视线图，再写分秒表演、运镜与焦点，收在可接续的画面。"

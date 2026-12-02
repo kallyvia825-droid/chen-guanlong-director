@@ -1,0 +1,26 @@
+{
+  "title": "镜头 01 · 俯视走位参考",
+  "subtitle": "填写对应时间段 · 规范图上左右和固定空间方向 · 示意图",
+  "areas": [
+    {"box": [330, 153, 860, 295]}
+  ],
+  "lines": [
+    {"role": "tape", "points": [[150, 420], [980, 420]], "dashed": true, "endpoints": true},
+    {"role": "camera", "points": [[800, 530], [685, 400]], "dashed": true, "arrow": true}
+  ],
+  "routes": [
+    {"role": "a", "points": [[418, 550], [490, 494], [560, 455]], "stop": true},
+    {"role": "camera", "points": [[538, 589], [680, 584], [800, 530]], "stop": true}
+  ],
+  "pins": [
+    {"role": "b", "point": [640, 369]}
+  ],
+  "labels": [
+    {"point": [523, 205], "text": "建筑入口", "size": 23},
+    {"point": [178, 385], "text": "固定边界", "role": "tape"},
+    {"point": [363, 550], "text": "A", "role": "a"},
+    {"point": [661, 354], "text": "B 定点", "role": "b"},
+    {"point": [812, 533], "text": "摄影机", "role": "camera"}
+  ],
+  "note": "用提示词补上动作先后、视线和焦点。"
+}
